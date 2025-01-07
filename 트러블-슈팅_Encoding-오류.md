@@ -19,7 +19,7 @@ console.log(fileName1, fileName2);
 
 ![문제 발생 해결](https://github.com/user-attachments/assets/cd562c32-dfa5-4e87-baab-9b7e9ca4aa64)
 
-특수문자와 공백이 url 인코딩 되지 않아서 발생한 에러였다 
+특수문자와 공백이 url 인코딩 되지 않아서 발생한 에러였다.
 
 JavaScript 코드에서 파일 이름을 URL 인코딩하여 서버로 요청을 보내도록 수정하면 끝. 
 이때 encodeURIComponent 함수를 사용하면 파일 이름을 인코딩한 후 요청 URL을 생성할 수 있다.
