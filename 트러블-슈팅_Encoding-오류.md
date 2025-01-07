@@ -13,13 +13,11 @@ console.log(fileName1, fileName2);
 이렇게 하고 실행시켜보니 
 이전 이미지가 불러와지지 않았다.
 
-![문제 발생](https://github.com/user-attachments/assets/41ff1c75-cbff-4a24-8ee2-a1fdc0810573)
-
 <br>
 
 #### 2. 문제 해결
 
-![문제 발생 해결](https://github.com/user-attachments/assets/d007072b-349c-4190-b020-d2ef0f0bfb30)
+![문제 발생 해결](https://github.com/user-attachments/assets/cd562c32-dfa5-4e87-baab-9b7e9ca4aa64)
 
 특수문자와 공백이 url 인코딩 되지 않아서 발생한 에러였다 
 
