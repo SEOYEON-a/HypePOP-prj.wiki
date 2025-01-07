@@ -55,12 +55,18 @@ const paginationContainer = document.getElementById('pagination');  또한
 
 
 해결은 adminMain.jsp에 
-<div id="popSList">
-	</div>를 추가로 생성해줘서
+```
+<div id="popSList"></div>
+```
+를 추가로 생성해줘서
 
-페이징은 <div id="pagination">         
-	    <span id="notice-page-numbers"></span>
-	</div> 여기에 생성되고 
+페이징은 
+```
+<div id="pagination">         
+    <span id="notice-page-numbers"></span>
+</div> 
+```
+여기에 생성되고 
 
 리스트 출력은 popSlist에 출력되도록 하여 popSList만 비워지고 비워진 곳에 리스트가 출력되어서
 페이징과 분리시켜 에러가 안나도록 수정했다.
