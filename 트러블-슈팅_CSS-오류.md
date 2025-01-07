@@ -39,7 +39,7 @@ const form = document.querySelector('form');
         if (element) {
             element.style.display = 'none';
         }
-    }); 
+}); 
 ```
 이렇게 작성하고 실행해보니 잘 되었다.
 
