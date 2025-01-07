@@ -4,10 +4,13 @@
 리스트가 adminMain.jsp 에 출력되는 기능이었는데
 계속 pagination이 null로 떴다.
 
+![문제 발생](https://github.com/user-attachments/assets/93434a92-e255-49b8-8adc-8851d2ee97ba)
+
 <br>
 
 #### 2. 문제 해결
 팝업스토어 관리하기를 활성화 시 
+
 function loadPopUpStores(page = 1, amount = 10) {
     fetch(`/admin/psList?pageNum=${page}&amount=${amount}`, {
         method: 'GET'
@@ -31,7 +34,9 @@ function loadPopUpStores(page = 1, amount = 10) {
     .catch(err => {
         console.log(err);
     });
-} 함수가 불러와지는데 이때 두번째 then에서 PopUpStoreLists 함수를 부르고 그 뒤에 
+} 
+
+함수가 불러와지는데 이때 두번째 then에서 PopUpStoreLists 함수를 부르고 그 뒤에 
 createPagination 함수를 부르는데 
 
 내가 PopUpStoreLists 함수에서 
