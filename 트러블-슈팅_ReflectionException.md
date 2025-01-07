@@ -2,6 +2,8 @@
 #### 1. 문제 발생
 ReflectionException 오류가 발생하였다.
 
+![문제 발생](https://github.com/user-attachments/assets/fa314650-f13a-4933-a07c-1d5a3035178f)
+
 <br>
 
 #### 2. 문제 해결
