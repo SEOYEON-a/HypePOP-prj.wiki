@@ -10,7 +10,7 @@
 
 #### 2. 문제 해결
 팝업스토어 관리하기를 활성화 시 
-
+```
 function loadPopUpStores(page = 1, amount = 10) {
     fetch(`/admin/psList?pageNum=${page}&amount=${amount}`, {
         method: 'GET'
@@ -35,7 +35,7 @@ function loadPopUpStores(page = 1, amount = 10) {
         console.log(err);
     });
 } 
-
+```
 함수가 불러와지는데 이때 두번째 then에서 PopUpStoreLists 함수를 부르고 그 뒤에 
 createPagination 함수를 부르는데 
 
